@@ -1,0 +1,10 @@
+{
+  "name": "sms-demo",
+  "version": "1.0.0",
+  "description": "华信短信平台 Node.js Demo",
+  "main": "sms_demo.js",
+  "scripts": {
+    "start": "node sms_demo.js"
+  },
+  "license": "MIT"
+}
